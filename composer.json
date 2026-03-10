@@ -1,0 +1,38 @@
+{
+    "name": "psc-acme/notifier-cart",
+    "description": "Package notifier-cart for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\NotifierCart\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "monolog/monolog": "^3.2.0",
+        "brick/math": "^0.12",
+        "doctrine/collections": "^2.0",
+        "symfony/validator": "^7.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan-symfony": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
